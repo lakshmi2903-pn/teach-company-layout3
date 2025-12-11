@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Inika:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inika", sans-serif;
+}
+
+header {
+    background-color: #dc9af2;
+}
+
+figcaption {
+    font-weight: bold;
+    margin-left: 20px;
+}
+
+.title-bar {
+    display: flex;
+}
+
+input[type="search"] {
+    width: 1200px;
+    height: 55px;
+    margin-top: 20px;
+    margin-left: 30px;
+    background-image: url(images3/search-icon.png);
+    background-repeat: no-repeat;
+    background-position: 1090px;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+}
+
+.fa-shopping-cart {
+    margin: 35px 20px;
+}
+
+.fa-bell {
+    margin: 35px 20px;
+}
+
+button {
+    padding: 10px 10px;
+    margin-top: 30px;
+    width: 200px;
+    height: 44px;
+    background-color: greenyellow;
+    border: greenyellow 2px solid;
+    border-radius: 5px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 50px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    padding: 20px 20px 20px 20px;
+    color: black;
+    font-size: 1.5rem;
+}
+
+.head1 {
+    font-size: 6rem;
+    color: white;
+}
+
+p {
+    font-size: 60px;
+    color: white;
+}
+
+.right-img {
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    background-image: url(images3/bg1.jfif);
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+.icons{
+    display: flex;
+    gap:30px;
+    margin-top: 30px;
+}
+.bottom {
+    display: flex;
+    justify-content: space-around;
+}
+.btn1{
+    background-color: orangered;
+    box-shadow: 3px 3px 3px black;
+    border: 2px solid orangered;
+    color: white;
+    font-size: 20px;
+}
+@media(max-width:1000px){
+    .head1{
+        font-size: 40px;
+    }
+    p{
+        font-size: 30px;
+        margin-top: 30px;
+    }
+    .img2{
+        width: 500px;
+    }
+}
+@media(max-width:700px){
+    nav ul li a{
+        font-size: 15px;
+    }
+    .head1{
+        font-size: 30px;
+    }
+    p{
+        font-size: 20px;
+        margin-top: 30px;
+    }
+    .img2{
+        width: 300px;
+    }
+}
